@@ -1,0 +1,1091 @@
+{
+  "development_counts": {
+    "front_kick": 6,
+    "high_block": 6,
+    "roundhouse_kick": 6
+  },
+  "split_counts": {
+    "front_kick": {
+      "train": 5,
+      "validation": 1,
+      "test": 1
+    },
+    "high_block": {
+      "train": 5,
+      "validation": 1,
+      "test": 1
+    },
+    "roundhouse_kick": {
+      "train": 5,
+      "validation": 1,
+      "test": 1
+    }
+  },
+  "original_split_seed": 43,
+  "split_definition": "Reuse the original validation list; all three new source videos enter training.",
+  "training_seed": 42,
+  "training_epochs": 30,
+  "labels": [
+    "front_kick",
+    "high_block",
+    "roundhouse_kick"
+  ],
+  "training_videos": [
+    "front_kick/yt_front_kick_01.npy",
+    "front_kick/yt_front_kick_02.npy",
+    "front_kick/yt_front_kick_03.npy",
+    "front_kick/yt_front_kick_04.npy",
+    "front_kick/yt_front_kick_06.npy",
+    "high_block/yt_high_block_01.npy",
+    "high_block/yt_high_block_02.npy",
+    "high_block/yt_high_block_04.npy",
+    "high_block/yt_high_block_05.npy",
+    "high_block/yt_high_block_06.npy",
+    "roundhouse_kick/yt_roundhouse_kick_02.npy",
+    "roundhouse_kick/yt_roundhouse_kick_03.npy",
+    "roundhouse_kick/yt_roundhouse_kick_04.npy",
+    "roundhouse_kick/yt_roundhouse_kick_05.npy",
+    "roundhouse_kick/yt_roundhouse_kick_06.npy"
+  ],
+  "validation_videos": [
+    "front_kick/yt_front_kick_05.npy",
+    "high_block/yt_high_block_03.npy",
+    "roundhouse_kick/yt_roundhouse_kick_01.npy"
+  ],
+  "independent_test_videos": [
+    "front_kick/b_front_01.npy",
+    "high_block/b_high_block_01.npy",
+    "roundhouse_kick/b_roundhouse_01.npy"
+  ],
+  "new_training_videos": [
+    "front_kick/yt_front_kick_06.npy",
+    "high_block/yt_high_block_06.npy",
+    "roundhouse_kick/yt_roundhouse_kick_06.npy"
+  ],
+  "selection_rule": "Highest video-level validation accuracy; ties favor simpler input features.",
+  "validation": {
+    "baseline": {
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "predictions": [
+        {
+          "video": "front_kick/yt_front_kick_05.npy",
+          "actual": "front_kick",
+          "predicted": "front_kick",
+          "predicted_probability": 0.35844770073890686,
+          "scores": {
+            "front_kick": 0.35844770073890686,
+            "high_block": 0.32302403450012207,
+            "roundhouse_kick": 0.3185282349586487
+          },
+          "detected_frames": 66,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 3,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.221407949924469,
+                "high_block": 0.590816080570221,
+                "roundhouse_kick": 0.1877758800983429
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.417439341545105,
+                "high_block": 0.23614384233951569,
+                "roundhouse_kick": 0.34641680121421814
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.4364958107471466,
+                "high_block": 0.14211219549179077,
+                "roundhouse_kick": 0.421392023563385
+              }
+            }
+          ]
+        },
+        {
+          "video": "high_block/yt_high_block_03.npy",
+          "actual": "high_block",
+          "predicted": "high_block",
+          "predicted_probability": 0.8032057881355286,
+          "scores": {
+            "front_kick": 0.15486887097358704,
+            "high_block": 0.8032057881355286,
+            "roundhouse_kick": 0.04192531481385231
+          },
+          "detected_frames": 100,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 5,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.2357204258441925,
+                "high_block": 0.7315603494644165,
+                "roundhouse_kick": 0.032719194889068604
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.1443837732076645,
+                "high_block": 0.832854688167572,
+                "roundhouse_kick": 0.022761564701795578
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.11945924162864685,
+                "high_block": 0.8459165692329407,
+                "roundhouse_kick": 0.034624237567186356
+              }
+            },
+            {
+              "first_frame": 45,
+              "last_frame": 74,
+              "scores": {
+                "front_kick": 0.13757619261741638,
+                "high_block": 0.8042530417442322,
+                "roundhouse_kick": 0.05817073583602905
+              }
+            },
+            {
+              "first_frame": 60,
+              "last_frame": 89,
+              "scores": {
+                "front_kick": 0.13720469176769257,
+                "high_block": 0.801444411277771,
+                "roundhouse_kick": 0.06135083734989166
+              }
+            }
+          ]
+        },
+        {
+          "video": "roundhouse_kick/yt_roundhouse_kick_01.npy",
+          "actual": "roundhouse_kick",
+          "predicted": "roundhouse_kick",
+          "predicted_probability": 0.46619200706481934,
+          "scores": {
+            "front_kick": 0.34884020686149597,
+            "high_block": 0.18496781587600708,
+            "roundhouse_kick": 0.46619200706481934
+          },
+          "detected_frames": 87,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 4,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.2515993118286133,
+                "high_block": 0.29603248834609985,
+                "roundhouse_kick": 0.45236822962760925
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.2848765254020691,
+                "high_block": 0.16419970989227295,
+                "roundhouse_kick": 0.5509237051010132
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.3919713795185089,
+                "high_block": 0.11311250180006027,
+                "roundhouse_kick": 0.49491608142852783
+              }
+            },
+            {
+              "first_frame": 45,
+              "last_frame": 74,
+              "scores": {
+                "front_kick": 0.4669135510921478,
+                "high_block": 0.16652657091617584,
+                "roundhouse_kick": 0.3665599226951599
+              }
+            }
+          ]
+        }
+      ],
+      "best_epoch": 12,
+      "best_window_validation_accuracy": 0.833,
+      "training_windows": 52,
+      "training_windows_by_class": {
+        "front_kick": 13,
+        "high_block": 25,
+        "roundhouse_kick": 14
+      },
+      "validation_windows": 12,
+      "validation_windows_by_class": {
+        "front_kick": 3,
+        "high_block": 5,
+        "roundhouse_kick": 4
+      }
+    },
+    "camera-ankle": {
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "predictions": [
+        {
+          "video": "front_kick/yt_front_kick_05.npy",
+          "actual": "front_kick",
+          "predicted": "front_kick",
+          "predicted_probability": 0.500823438167572,
+          "scores": {
+            "front_kick": 0.500823438167572,
+            "high_block": 0.09859531372785568,
+            "roundhouse_kick": 0.4005812704563141
+          },
+          "detected_frames": 66,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 3,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.37350547313690186,
+                "high_block": 0.2731698751449585,
+                "roundhouse_kick": 0.35332465171813965
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.6153054237365723,
+                "high_block": 0.017758090049028397,
+                "roundhouse_kick": 0.36693647503852844
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.5136592984199524,
+                "high_block": 0.00485794385895133,
+                "roundhouse_kick": 0.4814828038215637
+              }
+            }
+          ]
+        },
+        {
+          "video": "high_block/yt_high_block_03.npy",
+          "actual": "high_block",
+          "predicted": "high_block",
+          "predicted_probability": 0.8668727874755859,
+          "scores": {
+            "front_kick": 0.11386024951934814,
+            "high_block": 0.8668727874755859,
+            "roundhouse_kick": 0.019266903400421143
+          },
+          "detected_frames": 100,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 5,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.326147198677063,
+                "high_block": 0.6632095575332642,
+                "roundhouse_kick": 0.010643246583640575
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.0800597295165062,
+                "high_block": 0.9164246916770935,
+                "roundhouse_kick": 0.00351554318331182
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.03307279944419861,
+                "high_block": 0.960432767868042,
+                "roundhouse_kick": 0.0064944494515657425
+              }
+            },
+            {
+              "first_frame": 45,
+              "last_frame": 74,
+              "scores": {
+                "front_kick": 0.06703255325555801,
+                "high_block": 0.8965162038803101,
+                "roundhouse_kick": 0.03645114600658417
+              }
+            },
+            {
+              "first_frame": 60,
+              "last_frame": 89,
+              "scores": {
+                "front_kick": 0.06298893690109253,
+                "high_block": 0.8977808952331543,
+                "roundhouse_kick": 0.03923013061285019
+              }
+            }
+          ]
+        },
+        {
+          "video": "roundhouse_kick/yt_roundhouse_kick_01.npy",
+          "actual": "roundhouse_kick",
+          "predicted": "front_kick",
+          "predicted_probability": 0.5191256999969482,
+          "scores": {
+            "front_kick": 0.5191256999969482,
+            "high_block": 0.00664337957277894,
+            "roundhouse_kick": 0.4742308557033539
+          },
+          "detected_frames": 87,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 4,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.4575679302215576,
+                "high_block": 0.012273021042346954,
+                "roundhouse_kick": 0.5301589965820312
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.4601683020591736,
+                "high_block": 0.005800522863864899,
+                "roundhouse_kick": 0.5340312123298645
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.504731297492981,
+                "high_block": 0.0026397269684821367,
+                "roundhouse_kick": 0.49262893199920654
+              }
+            },
+            {
+              "first_frame": 45,
+              "last_frame": 74,
+              "scores": {
+                "front_kick": 0.6540353894233704,
+                "high_block": 0.005860247183591127,
+                "roundhouse_kick": 0.340104341506958
+              }
+            }
+          ]
+        }
+      ],
+      "best_epoch": 18,
+      "best_window_validation_accuracy": 0.833,
+      "training_windows": 52,
+      "training_windows_by_class": {
+        "front_kick": 13,
+        "high_block": 25,
+        "roundhouse_kick": 14
+      },
+      "validation_windows": 12,
+      "validation_windows_by_class": {
+        "front_kick": 3,
+        "high_block": 5,
+        "roundhouse_kick": 4
+      }
+    },
+    "body-ankle": {
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "predictions": [
+        {
+          "video": "front_kick/yt_front_kick_05.npy",
+          "actual": "front_kick",
+          "predicted": "front_kick",
+          "predicted_probability": 0.40683040022850037,
+          "scores": {
+            "front_kick": 0.40683040022850037,
+            "high_block": 0.20740115642547607,
+            "roundhouse_kick": 0.38576850295066833
+          },
+          "detected_frames": 66,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 3,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.2967381775379181,
+                "high_block": 0.3837662637233734,
+                "roundhouse_kick": 0.3194955885410309
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.4522643983364105,
+                "high_block": 0.1402050256729126,
+                "roundhouse_kick": 0.40753060579299927
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.4714885950088501,
+                "high_block": 0.09823212027549744,
+                "roundhouse_kick": 0.43027928471565247
+              }
+            }
+          ]
+        },
+        {
+          "video": "high_block/yt_high_block_03.npy",
+          "actual": "high_block",
+          "predicted": "high_block",
+          "predicted_probability": 0.688488781452179,
+          "scores": {
+            "front_kick": 0.19929926097393036,
+            "high_block": 0.688488781452179,
+            "roundhouse_kick": 0.11221196502447128
+          },
+          "detected_frames": 100,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 5,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.26899057626724243,
+                "high_block": 0.6256992220878601,
+                "roundhouse_kick": 0.10531017184257507
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.17872491478919983,
+                "high_block": 0.7429317831993103,
+                "roundhouse_kick": 0.07834324240684509
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.16048023104667664,
+                "high_block": 0.7406376600265503,
+                "roundhouse_kick": 0.09888210892677307
+              }
+            },
+            {
+              "first_frame": 45,
+              "last_frame": 74,
+              "scores": {
+                "front_kick": 0.19565042853355408,
+                "high_block": 0.6650524735450745,
+                "roundhouse_kick": 0.13929705321788788
+              }
+            },
+            {
+              "first_frame": 60,
+              "last_frame": 89,
+              "scores": {
+                "front_kick": 0.19265015423297882,
+                "high_block": 0.6681225299835205,
+                "roundhouse_kick": 0.1392272710800171
+              }
+            }
+          ]
+        },
+        {
+          "video": "roundhouse_kick/yt_roundhouse_kick_01.npy",
+          "actual": "roundhouse_kick",
+          "predicted": "roundhouse_kick",
+          "predicted_probability": 0.495493084192276,
+          "scores": {
+            "front_kick": 0.40074974298477173,
+            "high_block": 0.10375712066888809,
+            "roundhouse_kick": 0.495493084192276
+          },
+          "detected_frames": 87,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 4,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.2999734878540039,
+                "high_block": 0.13831987977027893,
+                "roundhouse_kick": 0.5617066621780396
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.3577989935874939,
+                "high_block": 0.09437338262796402,
+                "roundhouse_kick": 0.5478276014328003
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.4347876310348511,
+                "high_block": 0.07184619456529617,
+                "roundhouse_kick": 0.49336615204811096
+              }
+            },
+            {
+              "first_frame": 45,
+              "last_frame": 74,
+              "scores": {
+                "front_kick": 0.5104389786720276,
+                "high_block": 0.11048904806375504,
+                "roundhouse_kick": 0.379071980714798
+              }
+            }
+          ]
+        }
+      ],
+      "best_epoch": 8,
+      "best_window_validation_accuracy": 0.833,
+      "training_windows": 52,
+      "training_windows_by_class": {
+        "front_kick": 13,
+        "high_block": 25,
+        "roundhouse_kick": 14
+      },
+      "validation_windows": 12,
+      "validation_windows_by_class": {
+        "front_kick": 3,
+        "high_block": 5,
+        "roundhouse_kick": 4
+      }
+    },
+    "body-ankle-interpolated": {
+      "correct": 2,
+      "total": 3,
+      "accuracy": 0.6666666666666666,
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "predictions": [
+        {
+          "video": "front_kick/yt_front_kick_05.npy",
+          "actual": "front_kick",
+          "predicted": "high_block",
+          "predicted_probability": 0.4063614308834076,
+          "scores": {
+            "front_kick": 0.31025874614715576,
+            "high_block": 0.4063614308834076,
+            "roundhouse_kick": 0.28337982296943665
+          },
+          "detected_frames": 66,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 3,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.17536678910255432,
+                "high_block": 0.6491802930831909,
+                "roundhouse_kick": 0.17545290291309357
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.3512362539768219,
+                "high_block": 0.3441406190395355,
+                "roundhouse_kick": 0.3046230971813202
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.40417322516441345,
+                "high_block": 0.22576329112052917,
+                "roundhouse_kick": 0.370063453912735
+              }
+            }
+          ]
+        },
+        {
+          "video": "high_block/yt_high_block_03.npy",
+          "actual": "high_block",
+          "predicted": "high_block",
+          "predicted_probability": 0.8223692178726196,
+          "scores": {
+            "front_kick": 0.10908786207437515,
+            "high_block": 0.8223692178726196,
+            "roundhouse_kick": 0.06854291260242462
+          },
+          "detected_frames": 100,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 5,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.1494537740945816,
+                "high_block": 0.7793592214584351,
+                "roundhouse_kick": 0.07118698954582214
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.09822539985179901,
+                "high_block": 0.8494409322738647,
+                "roundhouse_kick": 0.052333682775497437
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.08651113510131836,
+                "high_block": 0.8546216487884521,
+                "roundhouse_kick": 0.0588672049343586
+              }
+            },
+            {
+              "first_frame": 45,
+              "last_frame": 74,
+              "scores": {
+                "front_kick": 0.10599694401025772,
+                "high_block": 0.8141003251075745,
+                "roundhouse_kick": 0.07990265637636185
+              }
+            },
+            {
+              "first_frame": 60,
+              "last_frame": 89,
+              "scores": {
+                "front_kick": 0.10525199770927429,
+                "high_block": 0.814323902130127,
+                "roundhouse_kick": 0.08042405545711517
+              }
+            }
+          ]
+        },
+        {
+          "video": "roundhouse_kick/yt_roundhouse_kick_01.npy",
+          "actual": "roundhouse_kick",
+          "predicted": "roundhouse_kick",
+          "predicted_probability": 0.3888345956802368,
+          "scores": {
+            "front_kick": 0.3428534269332886,
+            "high_block": 0.268312007188797,
+            "roundhouse_kick": 0.3888345956802368
+          },
+          "detected_frames": 87,
+          "low_visibility_ankle_frames": {
+            "left": 0,
+            "right": 0
+          },
+          "window_count": 4,
+          "window_scores": [
+            {
+              "first_frame": 0,
+              "last_frame": 29,
+              "scores": {
+                "front_kick": 0.2521694004535675,
+                "high_block": 0.36266541481018066,
+                "roundhouse_kick": 0.3851652145385742
+              }
+            },
+            {
+              "first_frame": 15,
+              "last_frame": 44,
+              "scores": {
+                "front_kick": 0.3080499470233917,
+                "high_block": 0.2734498679637909,
+                "roundhouse_kick": 0.418500155210495
+              }
+            },
+            {
+              "first_frame": 30,
+              "last_frame": 59,
+              "scores": {
+                "front_kick": 0.394188791513443,
+                "high_block": 0.17872144281864166,
+                "roundhouse_kick": 0.4270898401737213
+              }
+            },
+            {
+              "first_frame": 45,
+              "last_frame": 74,
+              "scores": {
+                "front_kick": 0.4170054793357849,
+                "high_block": 0.25841131806373596,
+                "roundhouse_kick": 0.3245832026004791
+              }
+            }
+          ]
+        }
+      ],
+      "best_epoch": 7,
+      "best_window_validation_accuracy": 0.833,
+      "training_windows": 52,
+      "training_windows_by_class": {
+        "front_kick": 13,
+        "high_block": 25,
+        "roundhouse_kick": 14
+      },
+      "validation_windows": 12,
+      "validation_windows_by_class": {
+        "front_kick": 3,
+        "high_block": 5,
+        "roundhouse_kick": 4
+      }
+    }
+  },
+  "selected": "baseline",
+  "independent_test": {
+    "correct": 2,
+    "total": 3,
+    "accuracy": 0.6666666666666666,
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "predictions": [
+      {
+        "video": "front_kick/b_front_01.npy",
+        "actual": "front_kick",
+        "predicted": "roundhouse_kick",
+        "predicted_probability": 0.43497434258461,
+        "scores": {
+          "front_kick": 0.35567107796669006,
+          "high_block": 0.20935450494289398,
+          "roundhouse_kick": 0.43497434258461
+        },
+        "detected_frames": 62,
+        "low_visibility_ankle_frames": {
+          "left": 0,
+          "right": 7
+        },
+        "window_count": 3,
+        "window_scores": [
+          {
+            "first_frame": 0,
+            "last_frame": 29,
+            "scores": {
+              "front_kick": 0.3285697400569916,
+              "high_block": 0.19655604660511017,
+              "roundhouse_kick": 0.4748741388320923
+            }
+          },
+          {
+            "first_frame": 15,
+            "last_frame": 44,
+            "scores": {
+              "front_kick": 0.3824799656867981,
+              "high_block": 0.13506878912448883,
+              "roundhouse_kick": 0.4824512302875519
+            }
+          },
+          {
+            "first_frame": 30,
+            "last_frame": 59,
+            "scores": {
+              "front_kick": 0.3559635877609253,
+              "high_block": 0.29643866419792175,
+              "roundhouse_kick": 0.34759774804115295
+            }
+          }
+        ]
+      },
+      {
+        "video": "high_block/b_high_block_01.npy",
+        "actual": "high_block",
+        "predicted": "high_block",
+        "predicted_probability": 0.7983405590057373,
+        "scores": {
+          "front_kick": 0.14756648242473602,
+          "high_block": 0.7983405590057373,
+          "roundhouse_kick": 0.05409293621778488
+        },
+        "detected_frames": 142,
+        "low_visibility_ankle_frames": {
+          "left": 0,
+          "right": 0
+        },
+        "window_count": 8,
+        "window_scores": [
+          {
+            "first_frame": 0,
+            "last_frame": 29,
+            "scores": {
+              "front_kick": 0.2652568519115448,
+              "high_block": 0.6287017464637756,
+              "roundhouse_kick": 0.10604142397642136
+            }
+          },
+          {
+            "first_frame": 15,
+            "last_frame": 44,
+            "scores": {
+              "front_kick": 0.2596045434474945,
+              "high_block": 0.6441104412078857,
+              "roundhouse_kick": 0.09628503024578094
+            }
+          },
+          {
+            "first_frame": 30,
+            "last_frame": 59,
+            "scores": {
+              "front_kick": 0.23018983006477356,
+              "high_block": 0.6758452653884888,
+              "roundhouse_kick": 0.09396481513977051
+            }
+          },
+          {
+            "first_frame": 45,
+            "last_frame": 74,
+            "scores": {
+              "front_kick": 0.12396784871816635,
+              "high_block": 0.8338442444801331,
+              "roundhouse_kick": 0.0421878919005394
+            }
+          },
+          {
+            "first_frame": 60,
+            "last_frame": 89,
+            "scores": {
+              "front_kick": 0.07477390766143799,
+              "high_block": 0.9018599390983582,
+              "roundhouse_kick": 0.02336614392697811
+            }
+          },
+          {
+            "first_frame": 75,
+            "last_frame": 104,
+            "scores": {
+              "front_kick": 0.06927221268415451,
+              "high_block": 0.9113972783088684,
+              "roundhouse_kick": 0.01933048851788044
+            }
+          },
+          {
+            "first_frame": 90,
+            "last_frame": 119,
+            "scores": {
+              "front_kick": 0.07660187035799026,
+              "high_block": 0.8994461297988892,
+              "roundhouse_kick": 0.023951992392539978
+            }
+          },
+          {
+            "first_frame": 105,
+            "last_frame": 134,
+            "scores": {
+              "front_kick": 0.08086483180522919,
+              "high_block": 0.8915193676948547,
+              "roundhouse_kick": 0.027615709230303764
+            }
+          }
+        ]
+      },
+      {
+        "video": "roundhouse_kick/b_roundhouse_01.npy",
+        "actual": "roundhouse_kick",
+        "predicted": "roundhouse_kick",
+        "predicted_probability": 0.6352245211601257,
+        "scores": {
+          "front_kick": 0.19350917637348175,
+          "high_block": 0.1712663173675537,
+          "roundhouse_kick": 0.6352245211601257
+        },
+        "detected_frames": 71,
+        "low_visibility_ankle_frames": {
+          "left": 0,
+          "right": 27
+        },
+        "window_count": 3,
+        "window_scores": [
+          {
+            "first_frame": 0,
+            "last_frame": 29,
+            "scores": {
+              "front_kick": 0.16041910648345947,
+              "high_block": 0.2887518107891083,
+              "roundhouse_kick": 0.5508290529251099
+            }
+          },
+          {
+            "first_frame": 15,
+            "last_frame": 44,
+            "scores": {
+              "front_kick": 0.16570307314395905,
+              "high_block": 0.10553670674562454,
+              "roundhouse_kick": 0.7287602424621582
+            }
+          },
+          {
+            "first_frame": 30,
+            "last_frame": 59,
+            "scores": {
+              "front_kick": 0.2544054090976715,
+              "high_block": 0.11951044946908951,
+              "roundhouse_kick": 0.6260841488838196
+            }
+          }
+        ]
+      }
+    ],
+    "checkpoint": "checkpoints/best_mlp.pth",
+    "checkpoint_sha256": "61eb3215bc05ac898ab2a0be4b95793b33f7a9c7432795ce7cd3747774d9e3f1",
+    "pose_preprocessing": "Recorded with rotation metadata applied before pose extraction."
+  }
+}
